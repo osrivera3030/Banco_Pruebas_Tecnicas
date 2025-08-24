@@ -142,8 +142,19 @@ Las columnas pueden variar según la normalización, pero típicamente incluyen:
 
 ---
 
+## 10) Uso de IA en el desarrollo
+
+La Inteligencia Artificial (IA) se empleó exclusivamente como apoyo en la redacción de documentación y explicaciones (este README, comentarios de código, guías de instalación).
+
+El código, lógica de negocio, conexión con fuentes de datos y repositorios fueron diseñados, implementados y probados directamente por el autor.
+
+La IA no sustituyó la construcción técnica del proyecto (extracción, normalización, persistencia, API REST, frontend, etc.), únicamente complementó la presentación y claridad del material.
+
+Esto garantiza que la evaluación del test refleje las habilidades reales de programación y diseño del autor, mientras que la IA actúa como herramienta de mejora en comunicación técnica y documentación.
+
 **Autoría / Créditos**  
 Fuente de datos: [PokeAPI](https://pokeapi.co/).  
 Frontend: React + Tailwind (CDN).  
 Backend: FastAPI + Uvicorn.  
 BD: SQLite.
+Oscar Rivera
