@@ -131,7 +131,7 @@ Las columnas pueden variar según la normalización, pero típicamente incluyen:
 - **Columna `date`**: los filtros `date_from`/`date_to` solo aplican **si la tabla tiene** `date`.
 - **Base de datos vacía**: asegúrate de ejecutar la parte ETL antes de iniciar la API.
 
-## 9) Criterios de evaluación (si esto es un “test técnico”)
+## 9) Criterios de evaluación 
 
 - Extracción confiable de fuente pública y manejo básico de errores.
 - Normalización clara a columnas analíticas.
